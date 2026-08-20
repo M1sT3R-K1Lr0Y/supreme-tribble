@@ -1,5 +1,5 @@
 # Minimum Reconstructability Baseline
-The Minimum Reconstructability Baseline (MRB) is a proposed policy derived from the Converged Infrastructure Forensics Model (CIFM).  In short, it answers the key question of "What do we need to do RIGHT NOW?" when attempting to implement the full model or the MVI (Minimum Viable Implementation), depending on the industry and purpose.
+The Minimum Reconstructability Baseline (MRB), derived from the CIFM, defines the minimum evidentiary capabilities an organization and its critical third parties must have in place before an incident occurs so that the event can later be reconstructed with defensible evidence and stated confidence.  It is vendor-neutral and focuses on whether the organization can determine what happened, what was affected, what remains uncertain, and what evidence supports those conclusions.
 
 ## Version Control
 
